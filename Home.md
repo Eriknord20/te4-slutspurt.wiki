@@ -10,6 +10,9 @@ Welcome to the te4-slutspurt wiki!
 Gjorde klart självbedömingen och ett möte där vi snackade om bedömingen.
 Jag började även sätta upp struckturen till python projektet. Kollade lite på Pep8 dokumnetioationen som api för format checking.
 ## 24/4: 
-Bytte ut format kontrolleraren Pep8 mot pycodestyle då Pep8 inte längre skulle stödjas av ny python versioner. Gjorde även en postgresdatabas. Skapade upp tabeler och la in lite dummy data. Jag laddade även ner en module som kallas flask. Den gör det möjligt att enkelt och snabbt få igång en webbapplikation. Tillbringade resten av dagen till att läsa på mer om flask. 
+Bytte ut format kontrolleraren Pep8 mot pycodestyle då Pep8 inte längre skulle stödjas av ny python versioner. Gjorde även en postgresdatabas. Skapade upp tabeller och la in lite dummy data. Jag laddade även ner en module som kallas flask. Den gör det möjligt att enkelt och snabbt få igång en webbapplikation. Tillbringade resten av dagen till att läsa på mer om flask. 
 Jag hade lite problem med att få postgres servern att starta. Va tvungen att installera om postgres och uppdatera all paket i homebrew. Efter det var allting löst.
 Kommer fortsätta med att läsa på om flask imorgon. 
+## 25/4
+Började dagen med att kolla igenom python dokumentationen för att fräsha upp minnet. Fixade till mapp och filstrukturen så att den stämde överäns med MVC-systemet. Gick sedan vidare till att läsa mer i Flask dokumentationen. 
+Läste även på lite om hur jag ska göra för att skicka sql förfrågningar i python. 
