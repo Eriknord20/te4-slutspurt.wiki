@@ -16,3 +16,5 @@ Kommer fortsätta med att läsa på om flask imorgon.
 ## 25/4
 Började dagen med att kolla igenom python dokumentationen för att fräsha upp minnet. Fixade till mapp och filstrukturen så att den stämde överäns med MVC-systemet. Gick sedan vidare till att läsa mer i Flask dokumentationen. 
 Läste även på lite om hur jag ska göra för att skicka sql förfrågningar i python. 
+## 29/4
+Fixade upp en ny postgres database. 
