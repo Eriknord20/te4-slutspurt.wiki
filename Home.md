@@ -22,3 +22,7 @@ Idag ändrade jag på filstrukturen och togbort onödiga mappar och filer. Kodad
 Fixade upp en ny postgres database då den förra jag gjorde bara användes för att testa så att det fungerade.
 ## 30/4
 Testade att skicka sql requests med python mot databasen. Började strurkturera upp en database med många till många förhållanden.
+## 2/5
+sjuk
+## 3/5
+sjuk
