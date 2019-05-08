@@ -26,3 +26,8 @@ Testade att skicka sql requests med python mot databasen. Började strurkturera 
 sjuk
 ## 3/5
 sjuk
+## 6/5
+Installerade pydoc och försölkte lista ut hur det fungerade.
+Gick igenom koden jag skrivit hittills och dokumenterade den.
+## 7/5
+Blev nästan klar med CRUD delen av applikationen.
