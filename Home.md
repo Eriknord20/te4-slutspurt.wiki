@@ -33,4 +33,5 @@ Gick igenom koden jag skrivit hittills och dokumenterade den.
 Blev nästan klar med CRUD delen av applikationen.
 ## 8/5
 Fortsatte med CRUD delen av applikationen. Fixade även dokumentation.
-## 9/5 Fixade med Dokumentationen. Den tekniska dokumentations programmet vill inte fungera som det skulle. FIck tillbringa endel till att få detta att fungera.
+## 9/5 
+Fixade med Dokumentationen. Den tekniska dokumentations programmet vill inte fungera som det skulle. FIck tillbringa endel till att få detta att fungera.
