@@ -35,3 +35,7 @@ Blev nästan klar med CRUD delen av applikationen.
 Fortsatte med CRUD delen av applikationen. Fixade även dokumentation.
 ## 9/5 
 Fixade med Dokumentationen. Den tekniska dokumentations programmet vill inte fungera som det skulle. FIck tillbringa endel till att få detta att fungera.
+## 10/5
+
+## 13/5
+Skrev manus till examensarbetet
